@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BYU Football</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body>
+    <header class="page-header">
+        <h1>BYU Football</h1>
+        <img src="../assets/img/cosmo.jpg" alt="Cosmo Icon" class="center-image">
+    </header>
+    <a href="#topPerformers" style="margin-bottom: 20px;">Top Performers</a>
+    <div class="tableauPlaceholder" id="viz1797572267676" style="position: relative">
+        <noscript>
+            <a href="#">
+                <img
+                    alt="Visualizing FBS College Football"
+                    src="https://public.tableau.com/static/images/Vi/VisualizingFBSCollegeFootball/VisualizingFBSCollegeFootball/1_rss.png"
+                    style="border: none"
+                />
+            </a>
+        </noscript>
+        <object class="tableauViz" style="display: none">
+            <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+            <param name="embed_code_version" value="3" />
+            <param name="site_root" value="" />
+            <param name="name" value="VisualizingFBSCollegeFootball/VisualizingFBSCollegeFootball" />
+            <param name="tabs" value="no" />
+            <param name="toolbar" value="yes" />
+            <param name="static_image" value="https://public.tableau.com/static/images/Vi/VisualizingFBSCollegeFootball/VisualizingFBSCollegeFootball/1.png" />
+            <param name="animate_transition" value="yes" />
+            <param name="display_static_image" value="yes" />
+            <param name="display_spinner" value="yes" />
+            <param name="display_overlay" value="yes" />
+            <param name="display_count" value="yes" />
+            <param name="language" value="en-US" />
+        </object>
+    </div>
+    <script type="text/javascript">
+        var divElement = document.getElementById("viz1797572267676");
+        var vizElement = divElement.getElementsByTagName("object")[0];
+        if (divElement.offsetWidth > 800) {
+            vizElement.style.width = "100%";
+            vizElement.style.height = "1127px";
+        } else if (divElement.offsetWidth > 500) {
+            vizElement.style.width = "100%";
+            vizElement.style.height = "1227px";
+        } else {
+            vizElement.style.width = "100%";
+            vizElement.style.height = "827px";
+        }
+        var scriptElement = document.createElement("script");
+        scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+    <h2 id="topPerformers">Top Performers 2026</h2>
+    <div class="schedule-layout">
+        <ul>
+            <li>Quarterback</li>
+                <ol>
+                    <li>Bear Bachmeier - 2,631 yds</li>
+                    <li>Treyson Bourguet - 15 yds</li>
+                </ol>
+            <li>Running Back</li>
+                <ol>
+                    <li>LJ Martin - 655 yds</li>
+                    <li>Preston Rex - 278 yds</li>
+                    <li>Journee Tonga - 184 yds</li>
+                </ol>
+            <li>Wide Receiver</li>
+                <ol>
+                    <li>Legend Glasker - 896 yds</li>
+                    <li>Kyler Kasper - 621 yds</li>
+                    <li>Jojo Phillips - 191 yds</li>
+                </ol>
+        </ul>
+        <div class="schedule-video">
+            <iframe
+                src="https://www.youtube.com/watch?v=GMTtX1gSruc"
+                title="BYU Football video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+    <footer class="back-home">
+        <a href="index.html">Back to Home</a>
+        <a>   |   </a>
+        <a href="webapp.html">CFP Bracket</a>
+    </footer>
+</body>
+</html>
